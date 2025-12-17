@@ -1,0 +1,28 @@
+h1 {
+    color: goldenrod;
+}
+
+body {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    text-align: center;
+    background-color: rgb(10, 93, 61);
+    color: white;
+    font-weight: bold;
+}
+
+#message-el {
+    font-style: italic;
+}
+
+button {
+    color: #016f32;
+    background-color: goldenrod;
+    width: 150px;
+    border: none;
+    border-radius: 4px;
+    padding: 8px;
+    margin: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
